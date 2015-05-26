@@ -5,3 +5,7 @@ There are many ways requirements can be written and structured, but this page de
 # Epics
 
 The epic cards represents the highest level of separation, containing an overall workflow of the feature, UI mocks and business value. Their purpose are to get a glimpse of the big picture, let's not go into too much details at this level.
+
+# Resources
+
+http://www.romanpichler.com/blog/10-tips-writing-good-user-stories/
