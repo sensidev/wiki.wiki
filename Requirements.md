@@ -40,14 +40,14 @@ Basically they represent the definition of done. We are using them to better und
 
 We appreciate many details here, but not redundant. In general an acceptance criteria pattern looks like this:
 
-Given **condition** when **event, then **outcome**.
+> Given **condition** when **event, then **outcome**.
 
 E.g:
-# Given the post detail page when I click the share button, then I see a context menu with two options.
-## Copy share link.
-## Share via Facebook.
-# Given the copy share link option when I click it, then I have the post page URL in my clipboard.
-# Given the share via Facebook option when I click it, then I am redirected to Facebook standard sharing page having the post's URL already filled in.
+1. Given the post detail page when I click the share button, then I see a context menu with two options.
+1. 1. Copy share link.
+1. 2. Share via Facebook.
+2. Given the copy share link option when I click it, then I have the post page URL in my clipboard.
+3. Given the share via Facebook option when I click it, then I am redirected to Facebook standard sharing page having the post's URL already filled in.
 
 ## Notes
 Each User Story is part of one epic card and only one.
