@@ -1,4 +1,4 @@
-Writing requirements it is a tough job, indeed. Project managers and technical writers are facing some incredible challenges when they are translating the stakeholder's vision into real requirements that are easy to understand by developers, can be estimated, planned and finally implemented.
+Writing requirements is a tough job, indeed. Project managers and technical writers are facing some incredible challenges when they are translating the stakeholder's vision into real requirements that are easy to understand by developers, can be estimated, planned and finally implemented.
 
 There are many ways requirements can be written and structured, but this page describes how we prefer them inside our tracking tool i.e. JIRA.
 
