@@ -18,7 +18,7 @@ An epic card holds the more groomed and grained *user stories*.
 
 # Story
 
-An user story describes in great detail a scenario that a specific user role will be able to achieve.
+A user story describes in great detail a scenario that a specific user role will be able to achieve.
 Roles are usually defined at the beginning of the project, but can be also added on the fly.
 
 E.g. Visitor, User, Staff User, Content Manager, Campaign Director etc.
