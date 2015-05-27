@@ -16,6 +16,8 @@ Epic cards are structured into *components*. One epic card can be part of one or
 
 An epic card holds the more groomed and grained *user stories*.
 
+![](https://raw.githubusercontent.com/sensidev/wiki/master/images/epics_with_stories.png)
+
 # Story
 
 A user story describes in great detail a scenario that a specific user role will be able to achieve.
