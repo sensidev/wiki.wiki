@@ -4,7 +4,7 @@ There are many ways requirements can be written and structured, but this page de
 
 # Components
 
-A component represents the highest level of separation. Generally we define them from the beginning of the project and add new components as needed on the fly.
+A component represents the highest level of separation. Generally we define them from the beginning of the project and add new components as needed, on the fly.
 
 E.g. Admin Panel, Web, iOS, Android, Mobile, REST API, Authentication etc.
 
