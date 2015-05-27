@@ -49,7 +49,6 @@ We appreciate many details here, but not redundant. In general an acceptance cri
 E.g:
 
 1. Given the post detail page when I click the share button, then I see a context menu with two options: Copy share link and Share via Facebook.
-1. 1. indent
 2. Given the copy share link option when I click it, then I have the post page URL in my clipboard.
 3. Given the share via Facebook option when I click it, then I am redirected to Facebook standard sharing page, having the post's URL already filled in the form.
 
