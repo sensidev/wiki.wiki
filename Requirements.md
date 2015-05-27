@@ -29,9 +29,13 @@ Typically a user story is written following this pattern:
 
 E.g:
 > As a Visitor, I can see the landing page of the website, so that I find all the contact info.
+
 > As a User, I can log in the system, so that I can edit my private articles.
+
 > As a Staff User, I can reset any user's password.
+
 > As a Content Manager, I can create new a post.
+
 > As a Content Manager, I can edit an existing post.
 
 ## Acceptance criteria
