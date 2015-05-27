@@ -40,7 +40,7 @@ Basically they represent the definition of done. We are using them to better und
 
 We appreciate many details here, but not redundant. In general an acceptance criteria pattern looks like this:
 
-> Given **condition** when **event, then **outcome**.
+> Given **condition** when **event**, then **outcome**.
 
 E.g:
 1. Given the post detail page when I click the share button, then I see a context menu with two options: Copy share link and Share via Facebook.
