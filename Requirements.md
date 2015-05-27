@@ -54,11 +54,11 @@ E.g:
 
 ## Notes
 Each User Story is part of one epic card and only one.
-User stories should follow the (INVEST)[http://en.wikipedia.org/wiki/INVEST_%28mnemonic%29] principle.
+User stories should follow the [INVEST](http://en.wikipedia.org/wiki/INVEST_%28mnemonic%29) principle.
 User stories should have a **Background** section, enhancing the overall understanding and coupling.
 
 # Estimating
-We roughly estimate user stories using (planing poker)[http://en.wikipedia.org/wiki/Planning_poker] sessions, but only after the Epics and their User stories are considered complete and well groomed.
+We roughly estimate user stories using [planing poker](http://en.wikipedia.org/wiki/Planning_poker) sessions, but only after the Epics and their User stories are considered complete and well groomed.
 
 # Other Resources
 
