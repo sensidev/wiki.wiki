@@ -56,7 +56,7 @@ E.g:
 
 ## Notes
 
-* Each User Story is part of one epic card and only one.
+* Each User Story is part of one epic card and exactly one.
 * User stories should follow the [INVEST](http://en.wikipedia.org/wiki/INVEST_%28mnemonic%29) principle.
 * User stories should have a **Background** section, enhancing the overall understanding and coupling.
 
