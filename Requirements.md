@@ -44,7 +44,9 @@ E.g:
 
 Basically they represent the definition of done. We are using them to better understand the details of the story, to perform the behavioural tests and to decide if the user story is fully implemented or not.
 
-We appreciate many details here, but not redundant. In general an acceptance criteria pattern looks like this:
+We appreciate many details here, but not redundant. An acceptance criteria shouldn't state the obvious and only describe in great detail the business logic, letting the UI mocks to describe the layout structure and how elements are styled. 
+
+In general an acceptance criteria pattern looks like this:
 
 > Given **condition** when **event**, then **outcome**.
 
