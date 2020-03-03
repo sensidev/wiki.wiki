@@ -7,7 +7,7 @@ We agree and follow agile [manifesto](https://agilemanifesto.org/) and [principl
 1. PO - `grooms` work items together with DEVs.
 1. PO - prioritize `Backlog` and ensures workload items in the `Dev Ready` column.
 1. PO - is **not** assigning working items to DEVs.
-1. DEVs -**pull** work from `Dev Ready` state.
+1. DEVs - **pull** work from `Dev Ready` state.
 1. DEVs - negotiate with the team and take in Progress top priority item first.
 1. DEVs - are responsible with the process of delivering **quality** working software for every working item i.e.
     1. Requirement clarifications with PO,
