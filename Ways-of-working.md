@@ -60,8 +60,8 @@ Not all DEVs are working full-time, so please let's set up those in such a way e
 
 # Glossary
 
-* PO - Product Owner
-* DEV - Software Developer
+* PO - Product Owner: The team's gate/interface to stakeholders and business.
+* DEV - Software Developer: The true core of any tech organisation.
 * Iteration - one working week
 * Staging Environment - A sandbox place we can safely break things without affecting our users. (`develop` git branch)
 * Production Environment - The place where our paying customers expects to see zero bugs :) (`master` git branch)
