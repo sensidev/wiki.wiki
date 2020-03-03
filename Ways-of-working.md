@@ -20,6 +20,12 @@ We agree and follow agile [manifesto](https://agilemanifesto.org/) and [principl
 1. Once a day or two DEVs deploy on `production environment` - on demand.
 1. Each week we release finished items.
 
+# Item working states
+
+| To Do                    | Dev Ready                                 | In Progress                 | Stuck                                                         | In Review                                 | Deployed                                                       | Done                                            |
+|--------------------------|-------------------------------------------|-----------------------------|---------------------------------------------------------------|-------------------------------------------|----------------------------------------------------------------|-------------------------------------------------|
+| Open items  from Backlog | Groomed items  ready to be pulled by DEVs | Actual development progress | For any reason the item waits on something. e.g. has blockers | Development ready waiting for code review | Code review passed Deployed on staging Ready for PO signed-off | PO signed-off Ready for deploying to production |
+
 # Ceremonies
 Not all DEVs are working full-time, so please let's set up those in such a way everybody can attend.
 
@@ -39,5 +45,5 @@ Not all DEVs are working full-time, so please let's set up those in such a way e
 * PO - Product Owner
 * DEV - Software Developer
 * Iteration - one working week
-* Staging Environment - A sandbox place we can safely break things without affecting our users. (`develop` branch)
-* Production Environment - The place where our paying customers expects to see zero bugs :) (`master` branch)
+* Staging Environment - A sandbox place we can safely break things without affecting our users. (`develop` git branch)
+* Production Environment - The place where our paying customers expects to see zero bugs :) (`master` git branch)
