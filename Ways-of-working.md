@@ -32,11 +32,10 @@ Open items from `Backlog`. To be discussed with the team, negotiated and moved t
 Actual software development progress.
 
 ### Stuck
-For any reason an item waits on something ends up here. e.g. has blockers, waits on something that another teammate is implementing/fixing.
-Assigned DEV is responsible to followup daily and make sure the item resume to normal state flow.
+For any reason an item waits on something will end up here. e.g. has blockers, waits on something that another teammate is implementing/fixing. Assigned DEV is responsible for followup daily and makes sure the item resume to normal state flow.
 
 ### In Review
-Development is ready, ready and waiting for code review from another DEV. We collectively own our code-base, let's make sure it stays clean and respects all our conventions and best practices.
+Development is ready and waiting for code review from another DEV. We collectively own our code-base, let's make sure it stays clean and respects all our conventions and best practices.
 
 ### Deployed
 Code review passed, Deployed on staging, ready and waiting for PO signed-off.
