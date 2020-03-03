@@ -15,25 +15,29 @@ We agree and follow agile [manifesto](https://agilemanifesto.org/) and [principl
     1. Code review,
     1. Helping teammates,
     1. Testing,
-    1. Deploying,
-    1. Check with PO, for PO sign off.
+    1. Deploying on `staging environment`,
+1. PO - pulls finished items from `Deployed` state for PO signed-off to move them to `Done`.
+1. Once a day or two DEVs deploy on `production environment` - on demand.
 1. Each week we release finished items.
 
 # Ceremonies
 Not all DEVs are working full-time, so please let's set up those in such a way everybody can attend.
 
-1. 15 min short sync meeting every day with **DEVs that are working on the project in that particular day**.
+1. max 15 minutes short sync meeting every day with **DEVs that are working on the project in that particular day**.
     1. What did you do yesterday?
     1. What will you do today?
     1. Are there any impediments in your way?
-1. At the end of each `Iteration` = one week, we will have a 45 min meeting - Team Retrospective.
-    1. What went wrong?
-    1. What went well?
-    1. How can we improve?
+1. At the end of each `Iteration` = one week, we will have a 45 minutes team improvement meeting i.e. `Team Retrospective`.
 1. Once a month we meet in person to build the `Backlog` - max 4h brainstorming session.
     1. What does the business need to build next?
     1. Create granular requirements as `epics` and `user stories`.
     1. There is no stupid idea, only brainstorming.
 1. Ad-hoc technical design meetings - optional, for each `user story` to discuss technical challenges.
 
+# Glossary
 
+* PO - Product Owner
+* DEV - Software Developer
+* Iteration - one working week
+* Staging Environment - A sandbox place we can safely break things without affecting our users. (`develop` branch)
+* Production Environment - The place where our paying customers expects to see zero bugs :) (`master` branch)
