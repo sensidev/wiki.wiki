@@ -1,4 +1,5 @@
-# Ways of working
+Ways of working
+===
 
 We agree and follow agile [manifesto](https://agilemanifesto.org/) and [principles](https://agilemanifesto.org/principles.html).
 
