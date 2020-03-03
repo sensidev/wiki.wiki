@@ -22,9 +22,27 @@ We agree and follow agile [manifesto](https://agilemanifesto.org/) and [principl
 
 # Item working states
 
-| To Do                    | Dev Ready                                 | In Progress                 | Stuck                                                         | In Review                                 | Deployed                                                       | Done                                            |
-|--------------------------|-------------------------------------------|-----------------------------|---------------------------------------------------------------|-------------------------------------------|----------------------------------------------------------------|-------------------------------------------------|
-| Open items  from Backlog | Groomed items  ready to be pulled by DEVs | Actual development progress | For any reason the item waits on something. e.g. has blockers | Development ready waiting for code review | Code review passed Deployed on staging Ready for PO signed-off | PO signed-off Ready for deploying to production |
+### To Do
+Open items from `Backlog`. To be discussed with the team, negotiated and moved to `Dev Ready` by PO.
+
+### Dev Ready
+`Groomed` items ready to be pulled by DEVs.
+
+### In Progress
+Actual software development progress.
+
+### Stuck
+For any reason an item waits on something ends up here. e.g. has blockers, waits on something that another teammate is implementing/fixing.
+Assigned DEV is responsible to followup daily and make sure the item resume to normal state flow.
+
+### In Review
+Development is ready, ready and waiting for code review from another DEV. We collectively own our code-base, let's make sure it stays clean and respects all our conventions and best practices.
+
+### Deployed
+Code review passed, Deployed on staging, ready and waiting for PO signed-off.
+
+### Done
+PO approved, is now ready to deploy in production environment.
 
 # Ceremonies
 Not all DEVs are working full-time, so please let's set up those in such a way everybody can attend.
