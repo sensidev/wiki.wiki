@@ -29,7 +29,7 @@ Open items from `Backlog`. To be discussed with the team, negotiated and moved t
 `Groomed` items ready to be pulled by DEVs.
 
 ### In Progress
-Actual software development progress.
+Actual software development progress. Every DEV is responsible to deliver bug-free working software. DEV must test the happy-path as well as edge case scenarios before considering to ask for code review.
 
 ### Stuck
 For any reason an item waits on something will end up here. e.g. has blockers, waits on something that another teammate is implementing/fixing. Assigned DEV is responsible for followup daily and makes sure the item resume to normal state flow.
